@@ -1,0 +1,48 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(10, 45px);
+  border: 2px solid #222;
+  margin: 15px 0;
+}
+
+.cell {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  position: relative;
+}
+
+.snake {
+  background: #ffcccc;
+}
+
+.ladder {
+  background: #ccffcc;
+}
+
+.token {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.p1 {
+  background: blue;
+}
+
+.p2 {
+  background: red;
+}

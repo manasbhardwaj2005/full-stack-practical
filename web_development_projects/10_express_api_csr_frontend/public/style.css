@@ -1,0 +1,11 @@
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 30px auto;
+}
+.product-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+}

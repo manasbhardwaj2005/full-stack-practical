@@ -1,0 +1,59 @@
+.app-container {
+  font-family: sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+.nav {
+  display: flex;
+  gap: 10px;
+}
+.seller-btn {
+  background: #222;
+  color: #fff;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+}
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+.payment-box {
+  margin-top: 20px;
+  background: #f9f9f9;
+  padding: 15px;
+}
+.order-card {
+  border: 1px solid #b2dfb2;
+  background: #f4fbf4;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+}
+.seller-form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.seller-table {
+  width: 100%;
+  border-collapse: collapse;
+}

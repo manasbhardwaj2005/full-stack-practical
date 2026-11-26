@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head><title><%= title %></title></head>
+<body>
+  <nav>
+    <a href="/">Home</a> | <a href="/about">About</a> | <a href="/contact">Contact</a> | <a href="/messages">Messages</a>
+  </nav>
+  <h1><%= title %></h1>
+
+  <% if (title === 'Contact') { %>
+    <form action="/contact" method="POST">
+      <input type="text" name="username" placeholder="Your Name" required><br>
+      <textarea name="message" placeholder="Message" required></textarea><br>
+      <button type="submit">Send</button>
+    </form>
+  <% } %>
+
+  <% if (title === 'Messages') { %>
+    <ul>
+      <% messages.forEach(m => { %>
+        <li><strong><%= m.user %>:</strong> <%= m.text %></li>
+      <% }) %>
+    </ul>
+    <form action="/clear" method="POST"><button type="submit">Clear All</button></form>
+  <% } %>
+</body>
+</html>

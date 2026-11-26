@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSR Product Catalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Add Product</h2>
+  <form id="productForm">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="number" id="price" placeholder="Price" required>
+    <input type="number" id="rating" step="0.1" max="5" placeholder="Rating (0-5)" required>
+    <button type="submit">Add Product</button>
+  </form>
+
+  <h2>Product List</h2>
+  <div id="productList"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
